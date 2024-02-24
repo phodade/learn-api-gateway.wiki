@@ -11,6 +11,8 @@
 ### 2.Why we need it
 * We need an API Gateway because it serves as a helpful middleman between different software programs, making sure they can communicate effectively, securely, and efficiently.\
 * It's like a bridge that helps connect different parts of a system, ensuring everything works smoothly and safely.
+
+
 * It provides a single entry point and hides the complexities of services in the backend.
 * The gateway handles routing requests to the appropriate services, aggregating data from multiple services, and applying policies consistently across all microservices. Traffic control - Load balancing, caching, rate limiting, etc.
 *An API gateway manages incoming requests and routes them based on key factors such as request path, headers, and query parameters, among others. 
