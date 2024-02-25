@@ -44,5 +44,5 @@ Additionally, it's essential to configure error handling for routing scenarios w
 Overall, implementing routing with an API Gateway involves defining routes, configuring routing rules, and handling errors to ensure that incoming requests are directed to the correct backend services efficiently and reliably.
 
 
-### ***** API Gateway GitHub Link: https://github.com/phodade/api-gateway
+### * API Gateway GitHub Link: https://github.com/phodade/api-gateway
 
